@@ -28,11 +28,13 @@ With this installation method you have SSH access to the Raspberry Pi for furthe
 If you choose to install Anthias directly from the Raspberry Pi Imager you will get BalenaOS and no SSH access.
 
 ## Configuring wifi
-In the console you can configure wifi with this command
+In the console you can configure wifi with this command on Raspian OS
 
     sudo raspi-config
 
-or using `nmcli` (Network Manager Command Line Interface)
+or using `nmcli` (Network Manager Command Line Interface) on Raspberry Pi Lite.
+
+Newer Ubuntu server versions use Netplan to manage network interfaces via YAML files.
 
 Command to see available wifi networks
 
